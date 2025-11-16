@@ -1,0 +1,11 @@
+# Bilgi Fişi Yönetim Sistemi - Gerekli Kütüphaneler
+# Python 3.8+ gereklidir
+
+# Tkinter (genellikle Python ile birlikte gelir)
+# Windows'ta otomatik yüklü
+
+# EXE oluşturmak için:
+pyinstaller==6.3.0
+
+# Yedek olarak:
+pillow==10.1.0
